@@ -1,20 +1,11 @@
-import React from "react";
-import styles from "./Projects.module.scss";
-import Title from "../../molecules/Title";
 import { projectDetails } from "./projectDetails";
 import Project from "./Project";
 
-function Projects() {
-  return (
-    <div className={styles.projectPage}>
-      <Title content="Projects" />
-      <div className={styles.projectsContainer}>
-        {projectDetails.map((projectDetail) => (
-          <Project details={projectDetail} />
-        ))}
-      </div>
+export default function Projects() {
+  return <section className="page">
+    <h1>Projects<span>.</span></h1>
+    <div className="grid">
+      {projectDetails.map(project => <Project key={project.title} details={project} />)}
     </div>
-  );
+  </section>;
 }
-
-export default Projects;

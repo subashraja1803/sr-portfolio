@@ -45,10 +45,10 @@ export const projectDetails = [
   {
     title: "Lost Gifts",
     description:
-      "A web application utilizing ReactJS, Redux, NodeJS, ExpressJS and MySQL DB with the purpose of facilitating the discovery and reporting of lost items. This comprehensive system empowers users to efficiently locate lost possessions and submit reports pertaining to missing belongings, seamlessly integrating front-end and back-end technologies to provide a user-friendly and database-driven solution.",
-    tech: ["ReactJS", "Redux", "NodeJS", "ExpressJS", "MySQL DB"],
+      "A community lost-and-found app where people post photos and locations of lost or found items. Users can search by keyword, category, or area. When they spot a match, they can request the item and message the person who posted it to verify ownership and arrange pickup.",
+    tech: ["React", "Redux Toolkit", "Java 21", "Spring Boot", "Cloud Firestore"],
     gitLink: "https://github.com/subashraja1803/lost-gifts-web",
-    inDevelopment: true,
+    deploymentURL: "https://lost-gifts-web.vercel.app",
   },
   {
     title: "IP Datagram Fragmentation - RFC 791",

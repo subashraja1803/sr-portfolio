@@ -1,81 +1,17 @@
-import React from "react";
-import { Tag } from "antd";
-import styles from "./About.module.scss";
-import Title from "../../molecules/Title";
 import { skills } from "./skills";
 
-function About() {
-  const {
-    languages = [],
-    frameworks = [],
-    database = [],
-    others = [],
-  } = skills;
-  return (
-    <div className={styles.aboutPage}>
-      <div className={styles.skillsSection}>
-        <Title content="Technical Skills" />
-        <div className={styles.skills}>
-          <div className={styles.languages}>
-            <Title
-              content="Languages"
-              className={styles.subHeader}
-              borderBottom={false}
-            />
-            <div className={styles.languagesList}>
-              {languages.map((lang) => (
-                <Tag className={styles.tag} color="magenta">
-                  {lang}
-                </Tag>
-              ))}
-            </div>
-          </div>
-          <div className={styles.frameworks}>
-            <Title
-              content="Frameworks"
-              className={styles.subHeader}
-              borderBottom={false}
-            />
-            <div className={styles.frameworksList}>
-              {frameworks.map((fw) => (
-                <Tag className={styles.tag} color="cyan">
-                  {fw}
-                </Tag>
-              ))}
-            </div>
-          </div>
-          <div className={styles.databases}>
-            <Title
-              content="Databases"
-              className={styles.subHeader}
-              borderBottom={false}
-            />
-            <div className={styles.databasesList}>
-              {database.map((db) => (
-                <Tag className={styles.tag} color="volcano">
-                  {db}
-                </Tag>
-              ))}
-            </div>
-          </div>
-          <div className={styles.others}>
-            <Title
-              content="Others"
-              className={styles.subHeader}
-              borderBottom={false}
-            />
-            <div className={styles.othersList}>
-              {others.map((other) => (
-                <Tag className={styles.tag} color="geekblue">
-                  {other}
-                </Tag>
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
+export default function About() {
+  return <section className="page">
+    <h1>About me<span>.</span></h1>
+    <p>I'm Subash Raja, a full stack developer with 4+ years of experience building web applications. I specialize in React, Node.js and JavaScript, with a focus on performance, usability and maintainable code.</p>
+    <h2>Technical skills</h2>
+    <div className="grid">
+      {Object.entries(skills).map(([group, items]) =>
+        <article key={group}>
+          <h3>{group === "database" ? "Databases" : group === "others" ? "Tools & other skills" : group}</h3>
+          <div className="tags">{items.map(item => <span key={item}>{item}</span>)}</div>
+        </article>
+      )}
     </div>
-  );
+  </section>;
 }
-
-export default About;

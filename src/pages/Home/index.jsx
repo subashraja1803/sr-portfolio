@@ -1,85 +1,37 @@
-import React, { useState } from "react";
-import styles from "./Home.module.scss";
-import SR_img from "../../assets/images/SR_Coorg_1.jpg";
-import Typewriter from "typewriter-effect";
+import { Link } from "react-router-dom";
+import { FiArrowUpRight, FiArrowRight, FiMail } from "react-icons/fi";
+import portrait from "../../assets/images/subash-raja.jpg";
 import { contactDetails } from "./ContactDetails";
 
-function Home() {
-  const [imageLoaded, setImageLoaded] = useState(false);
+export default function Home() {
   return (
-    <div className={styles.home}>
-      <div className={styles.profile}>
-        <div className={styles.imageContainer}>
-          <img
-            className={styles.profileImage}
-            style={imageLoaded ? { opacity: 1 } : { opacity: 0 }}
-            src={SR_img}
-            alt="Subash Raja"
-            onLoad={() => setImageLoaded(true)}
-          />
+    <section className="hero">
+      <div>
+        <div className="intro">Hello, I'm</div>
+        <h1>Subash Raja<span>.</span></h1>
+        <h2>Full Stack Developer</h2>
+        <p>I build fast, scalable web applications with React, Node.js and Java. I have 4+ years of experience working across the stack, from user interfaces to APIs.</p>
+        <div className="actions">
+          <Link className="button primary" to="/projects">View my work <FiArrowUpRight /></Link>
+          <Link className="button" to="/experience">My experience <FiArrowRight /></Link>
         </div>
-        <div className={styles.summary}>
-          <div className={styles.intro}>Subash Raja</div>
-          <div className={styles.role}>
-            <Typewriter
-              options={{
-                strings: [
-                  "Full Stack Developer",
-                  "Problem Solver",
-                  "Tech Enthusiast",
-                ],
-                autoStart: true,
-                loop: true,
-                deleteSpeed: 50,
-              }}
-            />
-          </div>
-          <div className={styles.detail}>
-            Full-Stack Software Engineer with 4+ years of experience delivering
-            scalable and high-performance web applications. Specialized in
-            ReactJS, Node, JavaScript and modern web frameworks with expertise
-            in full-stack development, UI/UX optimization, and performance
-            engineering. Dedicated to writing clean, maintainable code and
-            building scalable applications that make an impact.
-          </div>
-          <div className={styles.cta}>
-            <a
-              href="/projects"
-              className={`${styles.ctaButton} ${styles.primary}`}
-            >
-              View My Work
-            </a>
-            <a
-              href="#/experience"
-              className={`${styles.ctaButton} ${styles.secondary}`}
-            >
-              My Experience
-            </a>
-            <a
-              href="mailto:subashraja2001@gmail.com"
-              className={`${styles.ctaButton} ${styles.tertiary}`}
-            >
-              Get In Touch
-            </a>
-          </div>
-          <div className={styles.contactIcons}>
-            {contactDetails.map(({ icon, link }) => (
-              <a
-                href={link}
-                target="_blank"
-                rel="noreferrer"
-                className={styles.contactIcon}
-                title={link}
-                key={link}
-              >
-                {icon}
-              </a>
-            ))}
-          </div>
+        <div className="social">
+          {contactDetails.map(({ icon, name, link }) =>
+            <a key={name} href={link} target="_blank" rel="noreferrer" aria-label={name}>{icon}</a>
+          )}
+          <a href="mailto:subashraja2001@gmail.com" aria-label="Email Subash"><FiMail /></a>
         </div>
       </div>
-    </div>
+      <figure>
+        <div><img src={portrait} alt="Subash Raja in front of ships at the harbor" /></div>
+        <figcaption>Subash Raja</figcaption>
+        <svg className="spark" viewBox="0 0 90 90" aria-hidden="true">
+          <path d="M45 6L45 84M6 45H84M17 17L73 73M17 73L73 17" />
+        </svg>
+        <svg className="arrow" viewBox="0 0 155 94" aria-hidden="true">
+          <path d="M5 77C45 100 110 47 73 41C40 36 80 116 147 9M120 17L148 7L146 35" />
+        </svg>
+      </figure>
+    </section>
   );
 }
-
-export default Home;
