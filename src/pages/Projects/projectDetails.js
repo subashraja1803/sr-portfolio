@@ -17,14 +17,10 @@ export const projectDetails = [
   {
     title: "Life Made Easier",
     description:
-      "A web application, harnessing the capabilities of the Flutter Web framework and Firebase, to offer a wide array of services to our registered customers. This innovative platform leverages the YOLO (You Only Look Once) algorithm for real-time object detection, enhancing user experience and functionality. The amalgamation of cutting-edge web technologies and advanced object detection ensures seamless service delivery and customer satisfaction.",
-    tech: [
-      "Flutter",
-      "YOLO Object Detection Algorithm",
-      "Python Flask",
-      "Firebase",
-    ],
+      "A marketplace for local repairs and deliveries. Customers can upload a photo to get a service suggestion from YOLO, request a visit and rate the work. Providers can find jobs in their city and manage bookings from acceptance to completion.",
+    tech: ["Next.js", "Spring Boot", "Cloud Firestore", "Python Flask", "YOLOv3-tiny"],
     gitLink: "https://github.com/subashraja1803/life-made-easier",
+    deploymentURL: "https://life-made-easier-web.vercel.app",
   },
   {
     title: "Lost Gifts",
