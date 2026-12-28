@@ -27,22 +27,6 @@ export const projectDetails = [
     gitLink: "https://github.com/subashraja1803/life-made-easier",
   },
   {
-    title: "Rick and Morty Web",
-    description:
-      "A simple yet responsive and elegant web application developed using ReactJS, Redux, JavaScript and Jest technologies which categorises and displays the character, location and episode details of Rick and Morty with options to filter and search characters.",
-    tech: ["ReactJS", "Redux", "JavaScript", "Jest"],
-    gitLink: "https://github.com/subashraja1803/rick-morty-web",
-    deploymentURL: "https://rick-morty-web-alpha.vercel.app",
-  },
-  {
-    title: "CountDown Timer",
-    description:
-      "A Simple Count Down Timer Application with Start, Resume, Pause, Reset Operations.",
-    tech: ["ReactJS", "JavaScript"],
-    gitLink: "https://github.com/subashraja1803/count-down-timer",
-    deploymentURL: "https://count-down-timer-three.vercel.app",
-  },
-  {
     title: "Lost Gifts",
     description:
       "A community lost-and-found app where people post photos and locations of lost or found items. Users can search by keyword, category, or area. When they spot a match, they can request the item and message the person who posted it to verify ownership and arrange pickup.",

@@ -19,10 +19,21 @@ export const educationDetails = [
 ];
 
 export const experienceDetails = [
+{
+    role: "Software Development Engineer",
+    company: "Workday",
+    timePeriod: "06/2026 – Present",
+    location: "Chennai",
+    description: [
+      "Developed SHOP CMS, an internal tool for Samsung Mobile Shop Apps, enabling content management across multiple countries.",
+      "Built the Flagship UAT Dashboard from the ground up to streamline test case result updates for the Samsung SHOP App across diverse SKUs. Explored and implemented multiple bundling tools to optimize application bundle size and improve performance.",
+      "Wrote and implemented deployment automation scripts, user creation automation scripts, and additional automation tools for SPA environments, improving operational efficiency and reducing manual workload.",
+    ],
+  },
   {
     role: "Senior Software Engineer",
     company: "Altimetrik",
-    timePeriod: "05/2025 – Present",
+    timePeriod: "05/2025 – 05/2026",
     location: "Chennai",
     description: [
       "Developed SHOP CMS, an internal tool for Samsung Mobile Shop Apps, enabling content management across multiple countries.",
